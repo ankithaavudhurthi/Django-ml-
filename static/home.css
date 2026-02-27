@@ -1,0 +1,124 @@
+/* ===== PAGE BACKGROUND ===== */
+.homeContainer{
+    background-image: url('/static/bg-img.jpg');
+    min-height: 100vh; /* better than fixed height */
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    padding-bottom: 40px;
+}
+
+/* ===== HEADER ===== */
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center; /* added */
+    padding: 12px 30px; /* smoother spacing */
+    background-color: rgba(255,255,255,0.95);
+    width: 100%;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12); /* modern shadow */
+}
+
+/* ===== NAV BAR ===== */
+.linksbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center; /* added */
+    gap: 28px; /* cleaner spacing */
+    padding-right: 40px; /* reduced from 124px */
+}
+
+/* ===== LOGO ===== */
+.img{
+    height: 52px;
+}
+
+.logocontainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center; /* added */
+    padding-left: 40px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* ===== BODY TEXT ===== */
+.bodyContainer {
+    text-align: center;
+    color: black;
+    margin-top: 100px;
+}
+
+.heading{
+    color:black;
+    font-weight: bold;
+}
+
+.para{
+    font-family: "Roboto";
+    font-size: 34px;
+}
+
+/* ===== NAV LINKS ===== */
+.links{
+    color:black;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.links:hover{
+    color: #007bff;
+}
+
+/* ===== REGISTER CARD ===== */
+.RegisterBodyContainer {
+    text-align: center;
+    color: black;
+    
+    /* ⭐ adjusted width */
+    width: 380px;
+    max-width: 90%;
+    
+    background-color: rgba(255,255,255,0.95);
+    height: auto;
+
+    /* ⭐ perfect centering */
+    margin: 80px auto;
+
+    /* ⭐ modern look */
+    padding: 30px 28px;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.18);
+}
+
+/* ===== FORM INPUTS ===== */
+
+
+.RegisterBodyContainer input:focus{
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0,123,255,0.35);
+}
+
+/* ===== BUTTON ===== */
+.RegisterBodyContainer input[type="submit"]{
+    width: 50%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.RegisterBodyContainer input[type="submit"]:hover{
+    background-color: #0056b3;
+}

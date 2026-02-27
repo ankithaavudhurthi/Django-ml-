@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="../static/home.css" />
+</head>
+<body>
+     <div class=" container-fluid homeContainer">
+      <div class="header">
+        <div class="logocontainer">
+          <img src="../static/logo.png" class="img" />
+        </div>
+        <div class="linksbar">
+          <!-- we cannot write home.html or login.html in href because we are using django -->
+          <a href="/" class="links">Home</a>
+
+          <a href="/about" class="links">About</a>
+
+          <a href="/login" class="links">Login</a>
+
+          <a href="/register" class="links">Register</a>
+        </div>
+      </div>
+      <div class="RegisterBodyContainer">
+      <h1>Welcome to Main page</h1>
+      <form method="post" action="{% url 'main' %}">
+        {% csrf_token %}
+        <label for="CGPA">CGPA:</label>
+      <input type="number" name="CGPA"  step="0.01" min="0"/> <br /><br />
+      <label for="Internships">Number of Internships:</label>
+      <input type="number" name="Internships"  min="0" /> <br /><br />
+      <label for="AptitubeScore">AptitubeScore:</label>
+      <input type="number" name="AptitubeScore"  min="0" /> <br /><br />
+      <label for="CommunicationSkills">CommunicationSkills:</label>
+      <input type="number" name="CommunicationSkills"  min="0" /> <br /><br />
+      <label for="Project">Project:</label>
+      <input type="number" name="Project"   min="0"/> <br /><br />
+      <input type="submit" value="submit" />
+      <h1>{{result}}</h1>
+      </form>
+      </div>
+    </div>
+     </div>
+</body>
+</html>

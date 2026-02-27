@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+     <link rel="stylesheet" href="../static/home.css" />
+  </head>
+  <body>
+   <div class=" container-fluid homeContainer">
+      <div class="header">
+        <div class="logocontainer">
+          <img src="../static/logo.png" class="img" />
+        </div>
+        <div class="linksbar">
+          <!-- we cannot write home.html or login.html in href because we are using django -->
+          <a href="/" class="links">Home</a>
+
+          <a href="/about" class="links">About</a>
+
+          <a href="/login" class="links">Login</a>
+
+          <a href="/register" class="links">Register</a>
+        </div>
+      </div>
+      <div class="RegisterBodyContainer">
+      <h1>Welcome to Login page</h1>
+      <form method="post" action="">
+        {% csrf_token %}
+        <label fro="username">UserName:</label>
+        <input
+          type="text"
+          name="getusername"
+          placeholder="username"
+        /><br /><br />
+        <!--user enters name that name stores in name variable -->
+       
+        <label fro="password">password:</label>
+        <input
+          type="password"
+          name="getpassword"
+          password="password"
+        /><br /><br />
+        
+
+        <input type="submit" value="Login" />
+      </form>
+      </div>
+  </body>
+</html>

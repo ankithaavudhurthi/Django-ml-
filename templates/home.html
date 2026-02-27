@@ -1,0 +1,35 @@
+{% load static%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'home.css' %}" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container-fluid homeContainer">
+      <div class="header">
+        <div class="logocontainer">
+          <img src="{% static 'logo.png' %}" class="img" />
+        </div>
+        <div class="linksbar">
+          <!-- we cannot write home.html or login.html in href because we are using django -->
+          <a href="/" class="links">Home</a>
+
+          <a href="/about" class="links">About</a>
+
+          <a href="/login" class="links">Login</a>
+
+          <a href="/register" class="links">Register</a>
+        </div>
+      </div>
+      <div class="bodyContainer">
+        <h1 class="heading">Hi all Iam Ankitha</h1>
+        <br />
+        <p class="para">Welcome to MY PROJECT</p>
+        <p class="para">Register to my page</p>
+      </div>
+    </div>
+  </body>
+</html>
